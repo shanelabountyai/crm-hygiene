@@ -1,5 +1,12 @@
 # Next
 
+## 2026-12-12 (scheduled run): project write-up
+
+- **Built:** `docs/BRIEF.md` ("CRM Hygiene in Brief", opens with the At-a-glance block) and `docs/WRITEUP.md` (technical), on branch `docs/writeup-2026-12-11` cut from `main` `7c616ee`. Docs only; every claim cites a file or commit.
+- **Decided:** `docs/DECISIONS.md` created with D-01: a new log because none existed, the format taken from the batch-A write-ups because countersign returned 403, week three "not verified", and no connector calls.
+- **Left open (Shane):** review and merge the draft PR; rename the files if countersign's layout differs. The portal's state, Anthropic spend and whether LinkedIn #160/#161 were posted are not verified.
+- **Gate:** no CI in this repo. The diff is 4 markdown files. `node detect/check.js` and `node detect/check-apply.js` both print OK on `7c616ee`.
+
 **PROJECT CLOSED 2026-11-04.** Nothing left to pick up. PRD: https://claude.ai/artifact/BQBBTKvzCcAysjsWzFdTFg
 
 N2 sheet: https://docs.google.com/spreadsheets/d/1vwwpyjgoN8xu1GPMPlgagbNIyd15KIvgQE7FtJsogRw/edit (tabs `proposals` A:M, `snapshots` A:F, `run_log` A:R).
